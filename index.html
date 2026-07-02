@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="brand">My Portfolio</h1>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation">
+        ☰
+      </button>
+      <nav class="site-nav" id="site-nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-content">
+        <p class="eyebrow">Hello, I'm </p>
+        <h2>Ananya Sharma</h2>
+        <p class="hero-text">
+          A web developer building modern, responsive experiences using HTML, CSS, and JavaScript.
+        </p>
+        <a class="btn btn-primary" href="#projects">View Projects</a>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="container">
+        <h2>About Me</h2>
+        <p>
+          I create clean, user-friendly websites and enjoy turning ideas into functional web experiences.
+          I specialize in front-end development and love learning new tools and techniques.
+        </p>
+      </div>
+    </section>
+
+    <section class="section projects" id="projects">
+      <div class="container">
+        <h2>Projects</h2>
+        <div class="card-grid" id="project-grid"></div>
+      </div>
+    </section>
+
+    <section class="section skills" id="skills">
+      <div class="container">
+        <h2>Skills</h2>
+        <div class="skills-grid">
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JavaScript</span>
+          <span>Responsive Layouts</span>
+          <span>Git</span>
+          <span>UI Design</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container">
+        <h2>Contact</h2>
+        <p>Interested in working together? Send a message.</p>
+        <form class="contact-form" id="contact-form">
+          <label>
+            Name
+            <input type="text" id="name" placeholder="Your name" required />
+          </label>
+          <label>
+            Email
+            <input type="email" id="email" placeholder="you@example.com" required />
+          </label>
+          <label>
+            Message
+            <textarea id="message" rows="4" placeholder="Your message" required></textarea>
+          </label>
+          <button class="btn btn-primary" type="submit">Send Message</button>
+          <p class="form-status" id="form-status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Designed with HTML, CSS, and JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
